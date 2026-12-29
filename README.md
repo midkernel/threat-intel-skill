@@ -16,6 +16,8 @@ The Skills CLI installs the instructions for your selected agent. MCP setup is a
 
 ## Connect the MCP server
 
+[![Midkernel Threat Intel MCP connector](https://glama.ai/mcp/connectors/com.midkernel/threat-intel/badges/score.svg)](https://glama.ai/mcp/connectors/com.midkernel/threat-intel)
+
 Add a remote Streamable HTTP server in your MCP client using:
 
 ```text
